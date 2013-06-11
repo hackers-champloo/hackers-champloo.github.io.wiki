@@ -37,4 +37,4 @@ JavaScript | js
 
 CSS フレームワークとして[Foundation: The Most Advanced Responsive Front-end Framework from ZURB](http://foundation.zurb.com/)を使っています。
 
-Foundation に依存しているのは `_layout/layout.html` だけなので，デザインをスクラッチから組むみたい場合は差し替えればいいです。
+Foundation に依存しているのは `_layout/layout.html` だけなので，デザインをスクラッチから組みたい場合は差し替えればいいです。

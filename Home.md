@@ -38,3 +38,33 @@ JavaScript | js
 CSS フレームワークとして[Foundation: The Most Advanced Responsive Front-end Framework from ZURB](http://foundation.zurb.com/)を使っています。
 
 Foundation に依存しているのは `_layout/layout.html` だけなので，デザインをスクラッチから組みたい場合は差し替えればいいです。
+
+
+### ローカルでサイトのデータを編集する方法
+
+以下のツールがインストール済みであること
+
+- Git
+- Ruby
+- Bundler(RubyGems でインストール)
+
+Git リポジトリを clone する:
+
+    $ git clone git@github.com:hackers-champloo/hackers-champloo.github.io.git
+
+依存 gem をインストールする:
+
+    $ cd hackers-champloo.github.io
+    $ bundle install --path vendor/bundle
+
+Jekyll サーバを起動:
+
+    $ bundle exec jekyll --serve
+
+ブラウザで `http://localhost:4000` へアクセス
+
+スタイルシートや Markdown のファイルを編集しながら確認したい場合は Jekyll のサーバを以下のようにして起動:
+
+    $ bundle exec jekyll --serve --watch
+
+ファイルを編集後，HTML が再生成されるのでブラウザをリロードして反映されているか確かめてください。

@@ -59,12 +59,12 @@ Git リポジトリを clone する:
 
 Jekyll サーバを起動:
 
-    $ bundle exec jekyll --serve
+    $ bundle exec jekyll serve
 
 ブラウザで `http://localhost:4000` へアクセス
 
 スタイルシートや Markdown のファイルを編集しながら確認したい場合は Jekyll のサーバを以下のようにして起動:
 
-    $ bundle exec jekyll --serve --watch
+    $ bundle exec jekyll serve --incremental
 
 ファイルを編集後，HTML が再生成されるのでブラウザをリロードして反映されているか確かめてください。
